@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       turbo:
-        specifier: ^2.9.6
-        version: 2.9.6
+        specifier: 2.9.7-canary.4
+        version: 2.9.7-canary.4
       typescript:
         specifier: ^6.0.0
         version: 6.0.2
@@ -195,33 +195,33 @@ packages:
   '@rolldown/pluginutils@1.0.0-rc.15':
     resolution: {integrity: sha512-UromN0peaE53IaBRe9W7CjrZgXl90fqGpK+mIZbA3qSTeYqg3pqpROBdIPvOG3F5ereDHNwoHBI2e50n1BDr1g==}
 
-  '@turbo/darwin-64@2.9.6':
-    resolution: {integrity: sha512-X/56SnVXIQZBLKwniGTwEQTGmtE5brSACnKMBWpY3YafuxVYefrC2acamfjgxP7BG5w3I+6jf0UrLoSzgPcSJg==}
+  '@turbo/darwin-64@2.9.7-canary.4':
+    resolution: {integrity: sha512-0Vnj6swGrlO0V9e8KfTWffsuCCweHM3FPjQp7dd/gzm26D9eHcwZOAf6I2Yes7QULQLGLoXCVvuyE4hQZ0XsSw==}
     cpu: [x64]
     os: [darwin]
 
-  '@turbo/darwin-arm64@2.9.6':
-    resolution: {integrity: sha512-aalBeSl4agT/QtYGDyf/XLajedWzUC9Vg/pm/YO6QQ93vkQ91Vz5uK1ta5RbVRDozQSz4njxUNqRNmOXDzW+qw==}
+  '@turbo/darwin-arm64@2.9.7-canary.4':
+    resolution: {integrity: sha512-cIcdEX23dNMjFup9yXAsEn4NSRP8k6Yq3O2P6mP3uFzFzUmcYTq4S1TNgm/Ok+RMYyx6nlS/g63QYUoZXLUdww==}
     cpu: [arm64]
     os: [darwin]
 
-  '@turbo/linux-64@2.9.6':
-    resolution: {integrity: sha512-YKi05jnNHaD7vevgYwahpzGwbsNNTwzU2c7VZdmdFm7+cGDP4oREUWSsainiMfRqjRuolQxBwRn8wf1jmu+YZA==}
+  '@turbo/linux-64@2.9.7-canary.4':
+    resolution: {integrity: sha512-AHFQ6iHX7JkAQUrehCGpBZJ+QQXTBapAYKSLYN0Q+jEwQHFxNQs5QpOm42jYrf1LL7X/bUZeTtRG4rO0HonAoQ==}
     cpu: [x64]
     os: [linux]
 
-  '@turbo/linux-arm64@2.9.6':
-    resolution: {integrity: sha512-02o/ZS69cOYEDczXvOB2xmyrtzjQ2hVFtWZK1iqxXUfzMmTjZK4UumrfNnjckSg+gqeBfnPRHa0NstA173Ik3g==}
+  '@turbo/linux-arm64@2.9.7-canary.4':
+    resolution: {integrity: sha512-yHCR9b7krV4BB40ujonWsf0iBp1xETNQxlUsqqTLGc2MW48auTU9WMO9LgST2ZMOG6bgK2x1vDWBQ5wxEXQcnQ==}
     cpu: [arm64]
     os: [linux]
 
-  '@turbo/windows-64@2.9.6':
-    resolution: {integrity: sha512-wVdQjvnBI15wB6JrA+43CtUtagjIMmX6XYO758oZHAsCNSxqRlJtdyujih0D8OCnwCRWiGWGI63zAxR0hO6s9g==}
+  '@turbo/windows-64@2.9.7-canary.4':
+    resolution: {integrity: sha512-IwjK6deZ66vsQ3Coqre4MesGPNYeHALcC8h2yGYC+IPgLq2FPC3poKltL0vdmGh/RaMh0PHtbhL9AnwBEHFW3Q==}
     cpu: [x64]
     os: [win32]
 
-  '@turbo/windows-arm64@2.9.6':
-    resolution: {integrity: sha512-1XUUyWW0W6FTSqGEhU8RHVqb2wP1SPkr7hIvBlMEwH9jr+sJQK5kqeosLJ/QaUv4ecSAd1ZhIrLoW7qslAzT4A==}
+  '@turbo/windows-arm64@2.9.7-canary.4':
+    resolution: {integrity: sha512-dj2D8KlcutblMeIsHqw5gpWqQwZyZIsM8NdWezOM9FGgnB+YSNI5gtE539uwT0/hgNsrbWAnnseoj2qK3KYz5g==}
     cpu: [arm64]
     os: [win32]
 
@@ -384,8 +384,8 @@ packages:
   tslib@2.8.1:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
-  turbo@2.9.6:
-    resolution: {integrity: sha512-+v2QJey7ZUeUiuigkU+uFfklvNUyPI2VO2vBpMYJA+a1hKFLFiKtUYlRHdb3P9CrAvMzi0upbjI4WT+zKtqkBg==}
+  turbo@2.9.7-canary.4:
+    resolution: {integrity: sha512-2eZdKrnOwFSLI/rIY1055hWkdZV0lzPTbPu6JV+AVCBKnwEmJbkDkn2Mi7jf1uck1KQMmqomYkh5PZbtsLdnKA==}
     hasBin: true
 
   typescript@6.0.2:
@@ -524,22 +524,22 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.0-rc.15': {}
 
-  '@turbo/darwin-64@2.9.6':
+  '@turbo/darwin-64@2.9.7-canary.4':
     optional: true
 
-  '@turbo/darwin-arm64@2.9.6':
+  '@turbo/darwin-arm64@2.9.7-canary.4':
     optional: true
 
-  '@turbo/linux-64@2.9.6':
+  '@turbo/linux-64@2.9.7-canary.4':
     optional: true
 
-  '@turbo/linux-arm64@2.9.6':
+  '@turbo/linux-arm64@2.9.7-canary.4':
     optional: true
 
-  '@turbo/windows-64@2.9.6':
+  '@turbo/windows-64@2.9.7-canary.4':
     optional: true
 
-  '@turbo/windows-arm64@2.9.6':
+  '@turbo/windows-arm64@2.9.7-canary.4':
     optional: true
 
   '@tybys/wasm-util@0.10.1':
@@ -679,14 +679,14 @@ snapshots:
   tslib@2.8.1:
     optional: true
 
-  turbo@2.9.6:
+  turbo@2.9.7-canary.4:
     optionalDependencies:
-      '@turbo/darwin-64': 2.9.6
-      '@turbo/darwin-arm64': 2.9.6
-      '@turbo/linux-64': 2.9.6
-      '@turbo/linux-arm64': 2.9.6
-      '@turbo/windows-64': 2.9.6
-      '@turbo/windows-arm64': 2.9.6
+      '@turbo/darwin-64': 2.9.7-canary.4
+      '@turbo/darwin-arm64': 2.9.7-canary.4
+      '@turbo/linux-64': 2.9.7-canary.4
+      '@turbo/linux-arm64': 2.9.7-canary.4
+      '@turbo/windows-64': 2.9.7-canary.4
+      '@turbo/windows-arm64': 2.9.7-canary.4
 
   typescript@6.0.2: {}
 

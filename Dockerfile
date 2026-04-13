@@ -8,7 +8,7 @@ RUN corepack enable
 WORKDIR /app
 
 FROM base AS prepare
-RUN pnpm add -g turbo
+RUN pnpm add -g turbo@2.9.7-canary.4
 COPY . .
 RUN turbo prune app --docker
 
