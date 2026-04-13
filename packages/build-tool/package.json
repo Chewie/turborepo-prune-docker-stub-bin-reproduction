@@ -1,0 +1,34 @@
+{
+  "name": "build-tool",
+  "version": "0.0.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "publishConfig": {
+    "bin": {
+      "mytool": "./dist/index.js"
+    },
+    "exports": {
+      ".": "./dist/index.js",
+      "./package.json": "./package.json"
+    }
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "package.json",
+    "./dist"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsdown"
+  },
+  "devDependencies": {
+    "tsdown": "^0.21.7",
+    "typescript": "^6.0.0"
+  },
+  "bin": {
+    "mytool": "./src/index.ts"
+  }
+}
